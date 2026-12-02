@@ -1,28 +1,28 @@
 class Jrnl < Formula
   desc "Journal per project for coding agents, with search by meaning"
   homepage "https://github.com/gezibash/jrnl"
-  version "5.0.1"
+  version "5.0.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/gezibash/jrnl/releases/download/v5.0.1/jrnl_5.0.1_darwin_arm64.tar.gz"
-      sha256 "d028e28c0f8cf3270da93130bda8f35277a47c986659ac322fc69aa04186f725"
+      url "https://github.com/gezibash/jrnl/releases/download/v5.0.2/jrnl_5.0.2_darwin_arm64.tar.gz"
+      sha256 "29b55b3c56cc017d031a5089684fe9e310c1f4dfd42db6420c024e03312b981a"
     end
     on_intel do
-      url "https://github.com/gezibash/jrnl/releases/download/v5.0.1/jrnl_5.0.1_darwin_amd64.tar.gz"
-      sha256 "50331133961c04cd558d522042db23572ba189907fb32f6b8d9b862825e14941"
+      url "https://github.com/gezibash/jrnl/releases/download/v5.0.2/jrnl_5.0.2_darwin_amd64.tar.gz"
+      sha256 "603b7c2f07d50cee640b12ab8f5f5449b8515728cf257680c8e777b2ac97bb20"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/gezibash/jrnl/releases/download/v5.0.1/jrnl_5.0.1_linux_arm64.tar.gz"
-      sha256 "5c9ba06d8e7eb9c2815d24cd83ad0aebe5f9a43867084386a64672c77efe9c37"
+      url "https://github.com/gezibash/jrnl/releases/download/v5.0.2/jrnl_5.0.2_linux_arm64.tar.gz"
+      sha256 "d05e3aefba986ad341353f53fed914308ba7aac832d5cd8b875203519ed97bfa"
     end
     on_intel do
-      url "https://github.com/gezibash/jrnl/releases/download/v5.0.1/jrnl_5.0.1_linux_amd64.tar.gz"
-      sha256 "c9cc6a465106b5480e63058bba87ccf68df89e987cd1c467eab08d37732b8519"
+      url "https://github.com/gezibash/jrnl/releases/download/v5.0.2/jrnl_5.0.2_linux_amd64.tar.gz"
+      sha256 "ea3861930c7fadfae11c4618a6124f720b6c22ce2987961465224297d50bc0ac"
     end
   end
 
